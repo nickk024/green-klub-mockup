@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Green Klub — Manhattan's First Farm-to-Table Cannabis Microbusiness</title>
+  <meta name="description" content="Green Klub is Manhattan's first true cannabis microbusiness — a farm-to-table dispensary in Lower Manhattan. Free delivery on orders $50+." />
+  <!-- Unofficial design mockup — keep out of search indexes -->
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== Age gate ===== -->
+  <div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="ageGateTitle">
+    <div class="age-gate__card">
+      <div class="age-gate__logo">GREEN<span>KLUB</span></div>
+      <h2 id="ageGateTitle">Are you 21 or older?</h2>
+      <p>You must be of legal age to enter. Cannabis products are for adults 21+ only.</p>
+      <div class="age-gate__actions">
+        <button class="btn btn--primary" id="ageYes">Yes, I'm 21+</button>
+        <button class="btn btn--ghost" id="ageNo">No</button>
+      </div>
+      <small>NY State Licensed Dispensary · OCM-MICR-24-000186</small>
+    </div>
+  </div>
+
+  <!-- ===== Announcement bar ===== -->
+  <div class="announce">
+    <span class="announce__dot" aria-hidden="true"></span>
+    Free same-day delivery on orders $50+ across Lower Manhattan
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Green Klub home">GREEN<span>KLUB</span></a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#how">Farm-to-Table</a>
+        <a href="#shop">Shop</a>
+        <a href="#delivery">Delivery</a>
+        <a href="#about">About</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="https://dutchie.com/dispensary/green-klub" class="btn btn--primary btn--sm" target="_blank" rel="noopener">Shop Menu</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="hero__media" role="img" aria-label="Bright interior of the Green Klub dispensary"></div>
+      <div class="hero__scrim"></div>
+      <div class="container hero__content">
+        <span class="eyebrow">Lower Manhattan · NY Licensed</span>
+        <h1>A farm-to-table dispensary,<br />curated just for you.</h1>
+        <p class="hero__sub">Manhattan's first true cannabis microbusiness — bringing fresh, small-batch flower directly from farm to shelf to your door.</p>
+        <div class="hero__cta">
+          <a href="https://dutchie.com/dispensary/green-klub" class="btn btn--primary btn--lg" target="_blank" rel="noopener">Shop the Menu</a>
+          <a href="#how" class="btn btn--outline btn--lg">How it works</a>
+        </div>
+        <ul class="hero__trust">
+          <li>🌿 Small-batch &amp; locally grown</li>
+          <li>🛵 Free delivery $50+</li>
+          <li>✅ NY State licensed</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== How farm-to-table works ===== -->
+    <section class="section how" id="how">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow eyebrow--dark">Our model</span>
+          <h2>How farm-to-table cannabis works</h2>
+          <p>As a microbusiness, we control the whole chain — so what reaches you is fresher, more traceable, and grown with intention.</p>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <div class="step__icon">🌱</div>
+            <h3>1 · Grown small-batch</h3>
+            <p>Cultivated by NY craft farmers in limited harvests — no mass-market middlemen.</p>
+          </article>
+          <article class="step">
+            <div class="step__icon">🏬</div>
+            <h3>2 · Curated in-house</h3>
+            <p>We hand-select and shelf each batch ourselves at our South Street storefront.</p>
+          </article>
+          <article class="step">
+            <div class="step__icon">🛵</div>
+            <h3>3 · Direct to you</h3>
+            <p>Pick up in-store or get free same-day delivery on orders over $50.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Shop / categories ===== -->
+    <section class="section shop" id="shop">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow eyebrow--dark">Shop</span>
+          <h2>Browse by category</h2>
+          <p>Explore our live menu on Dutchie — updated as fresh batches land.</p>
+        </div>
+        <div class="cat-grid">
+          <a class="cat" href="https://dutchie.com/dispensary/green-klub" target="_blank" rel="noopener" style="--cat:#2f7d4a">
+            <span class="cat__emoji">🌸</span><span class="cat__name">Flower</span>
+          </a>
+          <a class="cat" href="https://dutchie.com/dispensary/green-klub" target="_blank" rel="noopener" style="--cat:#b5832e">
+            <span class="cat__emoji">🍯</span><span class="cat__name">Concentrates</span>
+          </a>
+          <a class="cat" href="https://dutchie.com/dispensary/green-klub" target="_blank" rel="noopener" style="--cat:#7a4fb5">
+            <span class="cat__emoji">🍬</span><span class="cat__name">Edibles</span>
+          </a>
+          <a class="cat" href="https://dutchie.com/dispensary/green-klub" target="_blank" rel="noopener" style="--cat:#2f6db5">
+            <span class="cat__emoji">💨</span><span class="cat__name">Vapes</span>
+          </a>
+          <a class="cat" href="https://dutchie.com/dispensary/green-klub" target="_blank" rel="noopener" style="--cat:#b53f57">
+            <span class="cat__emoji">🚬</span><span class="cat__name">Pre-Rolls</span>
+          </a>
+          <a class="cat" href="https://dutchie.com/dispensary/green-klub" target="_blank" rel="noopener" style="--cat:#3a8f86">
+            <span class="cat__emoji">✨</span><span class="cat__name">Accessories</span>
+          </a>
+        </div>
+        <div class="shop__cta">
+          <a href="https://dutchie.com/dispensary/green-klub" class="btn btn--primary btn--lg" target="_blank" rel="noopener">View full menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Delivery promise ===== -->
+    <section class="section delivery" id="delivery">
+      <div class="container delivery__inner">
+        <div class="delivery__copy">
+          <span class="eyebrow">The Green Klub promise</span>
+          <h2>Free same-day delivery on orders $50+</h2>
+          <p>Order before close and we'll bring it to your door across Lower Manhattan — same day, no fee. Under $50? Flat $5 delivery, or pick up in-store anytime.</p>
+          <ul class="ticks">
+            <li>Same-day across Lower Manhattan</li>
+            <li>Discreet, ID-checked handoff</li>
+            <li>Live order tracking</li>
+          </ul>
+          <a href="https://dutchie.com/dispensary/green-klub" class="btn btn--light btn--lg" target="_blank" rel="noopener">Start an order</a>
+        </div>
+        <div class="delivery__art" aria-hidden="true">
+          <div class="delivery__badge">$50+<small>free delivery</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section about" id="about">
+      <div class="container about__inner">
+        <div class="about__photo" role="img" aria-label="The Green Klub storefront on South Street"></div>
+        <div class="about__copy">
+          <span class="eyebrow eyebrow--dark">Our story</span>
+          <h2>Manhattan's first true microbusiness</h2>
+          <p>Green Klub was built on a simple idea: cannabis should be treated like good food — fresh, local, and traceable from the people who grow it to the people who enjoy it.</p>
+          <p>As a licensed New York microbusiness, we cultivate, curate, and deliver under one roof. That means tighter quality control, a smaller footprint, and a real relationship between our shelf and your stash.</p>
+          <a href="#visit" class="btn btn--outline">Visit the shop</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Video ===== -->
+    <section class="section video">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow eyebrow--dark">Watch</span>
+          <h2>Angelo's story</h2>
+          <p>The people and the mission behind Manhattan's first cannabis microbusiness.</p>
+        </div>
+        <div class="video__frame">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/nTnQuHDeNko"
+            title="ANGELO'S STORY – Green Klub"
+            loading="lazy"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Social proof ===== -->
+    <section class="section proof">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow eyebrow--dark">From the neighborhood</span>
+          <h2>What members are saying</h2>
+          <a class="proof__rating" href="https://www.google.com/maps/search/?api=1&amp;query=Green%20Klub%20Licensed%20Cannabis%20Dispensary%20108%20South%20St%20New%20York%20NY%2010038" target="_blank" rel="noopener">
+            <span class="stars">★★★★★</span>
+            <strong>5.0</strong> · 392 Google reviews
+          </a>
+        </div>
+        <div class="reviews">
+          <figure class="review">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>"A great spot with an awesome customer experience. The staff is friendly, knowledgeable, and really takes the time to help you find exactly what you're looking for without making you feel rushed. The store is well-organized, and the quality is consistently solid. Definitely a go-to cannabis shop."</blockquote>
+            <figcaption>— Gibby Gadget · Google</figcaption>
+          </figure>
+          <figure class="review">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>"Love this place — such a fun new concept to mix a bar-like community setting but with weed instead of liquor. Excited to see what else they put on in their smoking space!"</blockquote>
+            <figcaption>— Molly Mallgraf · Google</figcaption>
+          </figure>
+          <figure class="review">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>"Convenient location. Friendly &amp; knowledgeable bud tenders. Large selection. Great vibe!!"</blockquote>
+            <figcaption>— MF Gilchrist · Google</figcaption>
+          </figure>
+        </div>
+        <div class="shop__cta">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Green%20Klub%20Licensed%20Cannabis%20Dispensary%20108%20South%20St%20New%20York%20NY%2010038" class="btn btn--outline" target="_blank" rel="noopener">Read all 392 reviews on Google</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Klub Haus (demoted, explained) ===== -->
+    <section class="section klubhaus">
+      <div class="container klubhaus__inner">
+        <div class="klubhaus__copy">
+          <span class="eyebrow">Members &amp; events</span>
+          <h2>Klub Haus</h2>
+          <p>Our private tasting space for member events, brand drops, and farmer meet-and-greets. Reserve a spot for an upcoming session.</p>
+        </div>
+        <a href="http://theklubhaus.simplybook.me/" class="btn btn--outline" target="_blank" rel="noopener">RSVP for an event</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer" id="visit">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="logo logo--footer">GREEN<span>KLUB</span></div>
+        <p>Manhattan's first farm-to-table cannabis microbusiness.</p>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/greenklubnyc/" aria-label="Instagram" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.youtube.com/@greenklub" aria-label="YouTube" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <p>108 South St<br />New York, NY 10038</p>
+        <p><a href="tel:+16462200576">(646) 220-0576</a><br /><a href="mailto:info@greenklubnyc.com">info@greenklubnyc.com</a></p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Hours</h4>
+        <ul class="hours">
+          <li><span>Mon – Tue</span><span>10a – 10p</span></li>
+          <li><span>Wed – Sat</span><span>10a – 12a</span></li>
+          <li><span>Sunday</span><span>12p – 11p</span></li>
+        </ul>
+      </div>
+
+      <div class="footer__col footer__cta">
+        <h4>Ready to shop?</h4>
+        <a href="https://dutchie.com/dispensary/green-klub" class="btn btn--primary" target="_blank" rel="noopener">Shop Menu</a>
+        <span class="footer__license">License #OCM-MICR-24-000186</span>
+      </div>
+    </div>
+
+    <div class="container footer__legal">
+      <p>For use only by adults 21 years of age and older. Keep out of reach of children and pets. Cannabis products have not been analyzed or approved by the FDA. There may be health risks associated with the consumption of these products. Cannabis can impair concentration, coordination, and judgment — do not operate a vehicle or machinery under its influence.</p>
+      <div class="footer__sub">
+        <span>© 2026 Green Klub. All rights reserved.</span>
+        <span><a href="https://www.greenklubnyc.com/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a> · <a href="https://www.greenklubnyc.com/terms-of-use" target="_blank" rel="noopener">Terms of Use</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky mobile shop button -->
+  <a href="https://dutchie.com/dispensary/green-klub" class="sticky-shop" target="_blank" rel="noopener">Shop Menu</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
