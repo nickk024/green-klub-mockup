@@ -42,3 +42,17 @@
     a.addEventListener('click', close);
   });
 })();
+
+// ===== Sticky shop button — reveal after hero scrolls out of view =====
+(function () {
+  var sticky = document.querySelector('.sticky-shop');
+  var hero = document.querySelector('.hero');
+  if (!sticky || !hero || !('IntersectionObserver' in window)) return;
+
+  var observer = new IntersectionObserver(function (entries) {
+    // show the sticky CTA only once the hero (with its own CTAs) is no longer visible
+    sticky.classList.toggle('is-visible', !entries[0].isIntersecting);
+  }, { rootMargin: '-40px 0px 0px 0px' });
+
+  observer.observe(hero);
+})();
